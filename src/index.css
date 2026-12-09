@@ -1,0 +1,46 @@
+@import "@fontsource/prompt/500.css";
+@import "@fontsource/prompt/600.css";
+@import "@fontsource/prompt/700.css";
+@import "@fontsource/sarabun/400.css";
+@import "@fontsource/sarabun/500.css";
+@import "@fontsource/sarabun/600.css";
+@import "@fontsource/sarabun/700.css";
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Prompt", "Sarabun", sans-serif;
+  --font-sans: "Sarabun", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0f172a;
+    background-color: #f4f6f8;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Dotted academic worksheet textarea styling */
+.worksheet-textarea {
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 31px,
+    #cbd5e1 31px,
+    #cbd5e1 32px
+  );
+  line-height: 32px;
+  padding-top: 2px;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
